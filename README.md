@@ -57,3 +57,14 @@ Docker Desktop 上可用普通权限创建 `data/web`（PowerShell：`New-Item -
 
 项目自身代码采用 [MIT 许可证](LICENSE)。第三方组件仍适用其各自的许可，见[第三方组件说明](THIRD_PARTY_NOTICES.md)。
 
+## 自愿赞助
+
+本项目开源免费，所有代码可自由使用。
+
+赞助完全自愿，仅用来鼓励作者持续维护项目。赞助后不提供任何承诺、咨询、定制或 bug 修复保证。
+
+> 请理性打赏，量力而行。
+
+<a href="docs/donations/wechat.png"><img src="docs/donations/wechat.png" width="200" alt="微信支付赞助二维码"></a>
+<a href="docs/donations/alipay.png"><img src="docs/donations/alipay.png" width="200" alt="支付宝赞助二维码"></a>
+
