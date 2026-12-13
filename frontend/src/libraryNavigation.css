@@ -1,0 +1,15 @@
+.sidebar .brand{padding-bottom:18px}
+.sidebar .sidebar-reading-title{margin:14px 16px 0;color:var(--muted);font-size:13px;font-weight:600}
+.sidebar :is(.sidebar-main,.sidebar-reading,.sidebar-tools) a{display:grid;grid-template-columns:24px minmax(0,1fr) max-content;gap:10px;min-height:44px;padding-block:8px}
+.sidebar-reading-emoji{width:24px;text-align:center;line-height:1;font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif;font-size:17px}
+.sidebar :is(.sidebar-main,.sidebar-reading,.sidebar-tools,.sidebar-shelf-list) small{margin:0;text-align:right;font-variant-numeric:tabular-nums}
+.sidebar .sidebar-tools{margin-top:auto;padding-top:8px;border-top:1px solid var(--border)}
+.sidebar-shelves{margin:12px 0 0;padding-top:8px;border-top:1px solid var(--border)}
+.sidebar-shelf-heading{display:grid;grid-template-columns:minmax(0,1fr) max-content 40px;align-items:center;gap:4px;padding-inline:16px 5px}
+.sidebar-shelf-heading h2{margin:0;font-size:17px;font-weight:700;line-height:1.35;overflow-wrap:anywhere}
+.sidebar-shelf-action{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:40px;padding:4px;border:0;border-radius:8px;background:transparent;color:var(--primary);font-size:13px;font-weight:600;white-space:nowrap}
+.sidebar-shelf-action:hover,.sidebar-shelf-action[aria-current=page]{background:#e2e8f1;color:var(--primary)}
+.sidebar .sidebar-shelf-list a{display:grid;grid-template-columns:minmax(0,1fr) max-content;gap:10px;min-height:44px;font-size:14px}
+.sidebar-shelf-list a span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sidebar-shelf-empty{margin:3px 16px 10px;color:var(--muted);font-size:13px}
+.mobile-header .icon-button>.nav-glyph,.bottom-nav .nav-glyph{flex-basis:auto}

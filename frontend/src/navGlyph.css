@@ -1,0 +1,13 @@
+.nav-glyph{display:inline-grid;width:24px;height:24px;flex:0 0 24px;place-items:center;
+ border-radius:7px;color:var(--glyph-ink,#475873);background:var(--glyph-paper,#e8edf5);pointer-events:none}
+.nav-glyph[data-tone=library]{--glyph-ink:#2855b2;--glyph-paper:#e0e9ff}
+.nav-glyph[data-tone=shelves]{--glyph-ink:#93501d;--glyph-paper:#ffe9d5}
+.nav-glyph[data-tone=notes]{--glyph-ink:#7042a2;--glyph-paper:#efe5ff}
+.nav-glyph[data-tone=stats]{--glyph-ink:#087369;--glyph-paper:#dcf3ee}
+.nav-glyph[data-tone=settings]{--glyph-ink:#3b5f96;--glyph-paper:#e1eaf8}
+.nav-glyph[data-tone=favorite]{--glyph-ink:#ad3456;--glyph-paper:#fbe2ec}
+.nav-glyph[data-tone=wish]{--glyph-ink:#976009;--glyph-paper:#fcecc7}
+.nav-glyph[data-tone=archive]{--glyph-ink:#566585;--glyph-paper:#e8edf6}
+.nav-glyph[data-tone=filter]{--glyph-ink:#3865a7;--glyph-paper:#e1edfc}
+.nav-glyph[data-tone=favorite] svg{fill:#f4c9d8}
+.nav-glyph[data-tone=wish] svg{fill:#f7d773}

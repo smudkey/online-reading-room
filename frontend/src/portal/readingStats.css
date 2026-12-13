@@ -1,0 +1,50 @@
+.rr-reading-stats {padding-bottom:var(--rr-space-xl)}
+.rr-goal-grid {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.42fr);align-items:start;gap:clamp(12px,3vw,30px)}
+.rr-goal-panel {background:var(--rr-paper);border:1px solid var(--rr-line);border-radius:var(--rr-radius-panel);padding:clamp(16px,3vw,28px);min-width:0}
+.rr-goal-panel h2 {display:flex;align-items:center;gap:8px;font-size:19px}
+.rr-goal-panel h2 svg {color:var(--rr-active);flex:none}
+.rr-goal-head,.rr-goal-target-state,.rr-goal-day-detail,.rr-goal-actions {display:flex;align-items:center;flex-wrap:wrap;gap:6px 12px}
+.rr-goal-head,.rr-goal-target-state,.rr-goal-day-detail {justify-content:space-between}
+.rr-goal-head>span,.rr-goal-head>time,.rr-goal-target-state span,.rr-goal-note,.rr-goal-support {color:var(--rr-muted);font-size:13px}
+.rr-goal-value {font-size:2.375rem;line-height:1.24;font-weight:650;font-variant-numeric:tabular-nums;margin:18px 0 12px}
+.rr-goal-today progress {width:100%;height:8px;border:0;border-radius:4px;display:block;appearance:none;background:var(--rr-soft);color:var(--rr-active)}
+.rr-goal-today progress::-webkit-progress-bar {background:var(--rr-soft);border-radius:4px}
+.rr-goal-today progress::-webkit-progress-value {background:var(--rr-active);border-radius:4px}
+.rr-goal-today progress::-moz-progress-bar {background:var(--rr-active);border-radius:4px}
+.rr-goal-target-state {margin:9px 0 18px;font-size:14px;color:var(--rr-active);justify-content:flex-start}
+.rr-goal-target-state span {margin-inline-start:auto}
+.rr-goal-support,.rr-goal-note {margin:12px 0}
+.rr-goal-feedback {margin:7px 0 0;color:var(--rr-active);font-size:13px}
+.rr-goal-feedback:empty {display:none}
+.rr-goal-editor {display:grid;gap:10px;border-top:1px solid var(--rr-line);padding-top:12px}
+.rr-goal-editor label {display:grid;gap:4px}
+.rr-goal-editor input {width:min(100%,150px)}
+.rr-goal-editor .rr-button[aria-pressed=true] {border-color:var(--rr-active);background:var(--rr-soft);color:var(--rr-ink)}
+.rr-goal-month-tools,.rr-goal-month-nav {display:flex;align-items:center;gap:4px 8px;flex-wrap:wrap}
+.rr-goal-month-tools {justify-content:space-between;margin-top:8px}
+.rr-goal-month-nav h3 {margin:0;min-width:9ch;text-align:center;font-size:16px}
+.rr-goal-month-nav button:disabled {opacity:.5;cursor:default}
+.rr-goal-days {display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;margin:4px 0 12px}
+.rr-goal-weekday,.rr-goal-future-date {display:grid;place-items:center;min-height:26px;color:var(--rr-muted);font-size:12px}
+.rr-goal-future-date {min-height:44px;font-variant-numeric:tabular-nums;opacity:.72}
+.rr-goal-days button {display:grid;justify-items:center;align-content:center;gap:3px;border:1px solid var(--rr-line);background:var(--rr-paper);border-radius:var(--rr-radius-control);min-width:0;padding:4px 1px;font-size:13px;line-height:1.2;font-variant-numeric:tabular-nums;color:var(--rr-ink)}
+.rr-goal-read-dot {width:4px;height:4px;border-radius:50%;background:currentColor}
+.rr-goal-days button[data-activity=none] {grid-template-rows:auto 4px}
+.rr-goal-days button[aria-current=date] time {font-weight:750;text-decoration:underline;text-underline-offset:2px}
+.rr-goal-days button:focus-visible {z-index:1}
+.rr-goal-days button[data-activity=some] {background:var(--rr-soft)}
+.rr-goal-days button[data-activity=more] {background:color-mix(in srgb,var(--rr-active) 26%,var(--rr-paper))}
+.rr-goal-days button[data-activity=most] {background:var(--rr-active);color:var(--rr-on-green)}
+.rr-goal-days button:hover,.rr-goal-days button[aria-pressed=true] {box-shadow:inset 0 0 0 2px var(--rr-active);border-color:var(--rr-active)}
+.rr-goal-days button[data-activity=most][aria-pressed=true] {box-shadow:inset 0 0 0 2px var(--rr-on-green)}
+.rr-goal-day-detail {padding-top:10px;border-top:1px solid var(--rr-line);color:var(--rr-muted);font-size:14px}
+.rr-goal-day-detail strong {color:var(--rr-ink)}
+.rr-goal-skeleton {min-height:220px;border-radius:var(--rr-radius-panel);background:var(--rr-soft)}
+.rr-stat-detail {margin-top:24px;border:1px solid var(--rr-line);border-radius:var(--rr-radius-panel);background:var(--rr-paper)}
+.rr-stat-heading {display:flex;align-items:center;gap:8px;padding:16px;color:var(--rr-ink)}
+.rr-stat-heading svg {color:var(--rr-active);flex:none}
+.rr-stat-heading h2 {margin:0;font-size:16px}
+.rr-stat-heading p {margin:2px 0 0;color:var(--rr-muted);font-size:13px}
+.rr-stat-detail .statistics-embedded {border-top:1px solid var(--rr-line);padding:clamp(12px,3vw,24px)}
+@media(max-width:760px){.rr-goal-grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:380px){.rr-goal-history{padding-inline:10px}.rr-goal-days{gap:3px}.rr-goal-month-nav{gap:2px}.rr-goal-month-nav h3{font-size:14px}}

@@ -1,0 +1,36 @@
+/* Portal theme only. The reader retains its independent theme and zoom. */
+.library-portal {
+ --rr-bg:#f7f7f1;
+ --rr-paper:#fffef9;
+ --rr-ink:#182722;
+ --rr-green:#142e28;
+ --rr-active:#285a44;
+ --rr-soft:#e9eee2;
+ --rr-muted:#536359;
+ --rr-line:#dce2d7;
+ --rr-gold:#e8c66c;
+ --rr-on-green:#fffdf0;
+ --rr-focus:#347754;
+ --rr-font-display:"Noto Serif SC","Source Han Serif SC","Songti SC","SimSun",serif;
+ --rr-font-ui:system-ui,"Microsoft YaHei","PingFang SC",sans-serif;
+ --rr-body-size:15px;
+ --rr-title-size:clamp(34px,4vw,54px);
+ --rr-shell-width:1200px;
+ --rr-gutter:32px;
+ --rr-control:44px;
+ --rr-space-xs:8px;
+ --rr-space-sm:12px;
+ --rr-space-md:16px;
+ --rr-space-lg:24px;
+ --rr-space-xl:32px;
+ --rr-radius-control:8px;
+ --rr-radius-panel:14px;
+ --ink:var(--rr-ink);
+ --primary:var(--rr-active);
+ --muted:var(--rr-muted);
+ --surface:var(--rr-paper);
+ --border:var(--rr-line);
+ --selected:var(--rr-soft);
+}
+@media(max-width:800px){.library-portal{--rr-gutter:18px}}
+@media(max-width:620px){.library-portal{--rr-gutter:14px}}

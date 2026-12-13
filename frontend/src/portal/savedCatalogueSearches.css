@@ -1,0 +1,33 @@
+.rr-saved-search-tools{display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:4px 12px;margin:0 0 var(--rr-space-md)}
+.library-portal dialog.rr-saved-search-dialog{width:min(590px,calc(100% - 24px));padding:var(--rr-space-lg)}
+.rr-saved-search-dialog>header{gap:8px;margin-bottom:4px}
+.rr-saved-search-dialog>header h2{color:var(--rr-ink)}
+.rr-saved-description,.rr-saved-message{margin:4px 0 12px;font-size:.875rem;color:var(--rr-muted);overflow-wrap:anywhere}
+.rr-saved-message[role=alert]{color:var(--rr-ink)}
+.rr-saved-search-dialog .rr-saved-editor{
+ display:grid;gap:8px;padding:12px;margin:14px 0;background:var(--rr-bg);
+ border:1px solid var(--rr-line);border-radius:var(--rr-radius-control)
+}
+.rr-saved-editor label{gap:4px;color:var(--rr-ink);font-weight:650;font-size:.875rem}
+.rr-saved-editor input{width:100%;border-color:var(--rr-line);color:var(--rr-ink);background:var(--rr-paper);font-size:16px;font-weight:400}
+.rr-saved-editor p{margin:0;color:var(--rr-muted);font-size:.875rem;overflow-wrap:anywhere}
+.rr-saved-actions{display:flex;justify-content:flex-end;gap:8px;flex-wrap:wrap}
+.rr-saved-list-heading{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:4px 12px;margin:8px 0 3px}
+.rr-saved-list-heading h3{margin:0;color:var(--rr-ink);font-size:.9375rem}
+.rr-saved-list-heading h3 small{color:var(--rr-muted);font-weight:400;font-variant-numeric:tabular-nums}
+.rr-saved-list-heading p{margin:0;font-size:.875rem}
+.rr-saved-list{margin:0;padding:0;list-style:none;border-top:1px solid var(--rr-line)}
+.rr-saved-list li{display:grid;grid-template-columns:minmax(0,1fr) 44px 44px;align-items:center;gap:2px;padding:4px 0;border-bottom:1px solid var(--rr-line)}
+.rr-saved-apply{
+ justify-content:space-between;min-width:0;gap:8px;padding:8px;border:0;text-align:start;color:var(--rr-ink);
+ background:transparent
+}
+.rr-saved-apply span{min-width:0;overflow-wrap:anywhere}
+.rr-saved-apply svg{flex:none;color:var(--rr-active)}
+.rr-saved-apply:hover{background:var(--rr-soft)}
+.rr-saved-apply strong,.rr-saved-apply small{display:block}
+.rr-saved-apply small{margin-top:3px;color:var(--rr-muted);font-size:.8125rem}
+@media(max-width:620px){
+ .rr-saved-search-tools{justify-content:flex-start;column-gap:8px}
+ .library-portal dialog.rr-saved-search-dialog{padding:var(--rr-space-md)}
+}

@@ -1,0 +1,34 @@
+.library .library-book-link {display:block;border-radius:4px}
+.library .library-book-link .cover {
+ border:1px solid #243b5524;
+ border-radius:4px;
+ box-shadow:0 2px 6px #243b551f;
+}
+.library .library-book-link:hover .book-title {color:var(--primary)}
+.library .book-title {margin-top:9px;min-height:44px;line-height:1.4;overflow-wrap:anywhere}
+.library .book-select {
+ position:static;
+ min-width:28px;
+ min-height:44px;
+ padding:4px;
+ align-items:center;
+ justify-content:center;
+ background:transparent;
+ cursor:pointer;
+}
+.library .book-select input {width:17px;min-height:17px}
+.library .book-card .author {margin:3px 0 0}
+.library .book-card .book-bottom {gap:4px;border-top:1px solid var(--border);margin-top:8px}
+.library-list-book {display:flex;align-items:center;gap:12px;min-height:44px;color:var(--ink);font-weight:600;overflow-wrap:anywhere}
+.library-list-book:hover {color:var(--primary)}
+.library-list-cover {width:40px;flex:none}
+.library-list-cover .cover.small {width:100%;padding:5px}
+.library-list-cover .cover.small strong {font-size:8px;line-height:1.2}
+@media(min-width:761px) {
+ .library .library-book-list :is(th,td):first-child {min-width:190px}
+}
+@media(max-width:760px) {
+ .library-list-cover {display:none}
+ .library-list-book {display:block;min-height:0;padding:5px 0 0}
+ .library .book-card .book-bottom {grid-template-columns:28px minmax(0,1fr) 32px;gap:2px 4px;padding-top:5px}
+}

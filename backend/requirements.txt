@@ -1,0 +1,10 @@
+fastapi>=0.115,<1
+uvicorn[standard]>=0.34,<1
+python-multipart>=0.0.20
+pypdf[crypto]>=7.3,<8
+pypdfium2>=4.30,<6
+Pillow>=12.3,<13
+beautifulsoup4>=4.13,<5
+bleach>=6.2,<7
+charset-normalizer>=3.4,<4
+tzdata>=2025.1

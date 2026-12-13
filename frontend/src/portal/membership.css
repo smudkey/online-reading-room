@@ -1,0 +1,155 @@
+.membership-page{padding-top:27px}
+.rr-membership-intro{display:flex;align-items:end;justify-content:space-between;gap:18px;padding:clamp(25px,4.2vw,58px);background:var(--rr-green);color:#fffbed;border-radius:16px}
+.rr-membership-intro p{color:#e0e9ce;margin:10px 0 0}
+.rr-membership-intro .rr-primary{background:var(--rr-gold);border-color:var(--rr-gold);color:var(--rr-green)}
+.rr-membership-intro .rr-primary:hover{background:#f4d893}
+.rr-membership-status{display:grid;align-content:center;gap:6px;max-width:100%;padding:12px 16px;border:1px solid #6f8974;border-radius:8px;overflow-wrap:anywhere}
+.rr-membership-status>span{display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:12px;color:#dce7cf}
+.rr-membership-status .rr-link{min-height:36px;font-size:13px;color:#f0d788}
+.rr-membership-benefits{display:flex;align-items:flex-start;gap:10px;margin:17px 0 28px;padding:17px;border-radius:10px;background:#e8eee1;color:var(--rr-green)}
+.rr-membership-benefits svg{flex:none;margin-top:3px}
+.rr-membership-benefits h2,.rr-plan-section h2{font-size:20px;margin:0}
+.rr-membership-benefits p{margin:4px 0 0;font-size:14px;color:#3d5547}
+.library-portal .rr-plans{margin-top:13px;gap:12px}
+.library-portal .rr-plan{display:flex;flex-direction:column;min-width:0;background:var(--rr-paper);padding:17px;border:1px solid var(--rr-line);border-radius:11px}
+.rr-plan h3,.web-plan.rr-plan h3{margin:0;font-size:18px;line-height:1.55;overflow-wrap:anywhere}
+.rr-plan-duration{font-size:13px;color:var(--rr-muted);margin:3px 0 0}
+.rr-price{font-size:clamp(22px,2.4vw,36px);line-height:1.15;letter-spacing:-.03em;font-variant-numeric:tabular-nums;font-weight:750;margin:20px 0 13px;overflow-wrap:anywhere}
+.rr-price.is-unavailable{font-size:20px;color:var(--rr-muted);letter-spacing:0}
+.rr-plan .rr-button{margin-top:auto;white-space:normal}
+.rr-plan-caption,.rr-plan-average{color:var(--rr-muted);font-size:13px;margin:6px 0 12px}
+.rr-plan-average{margin:0 0 14px;min-height:1.55em}
+.rr-payment-steps{display:flex;flex-wrap:wrap;gap:10px 24px;padding:15px 0 12px;margin:7px 0 0;list-style:none;color:var(--rr-muted)}
+.rr-payment-steps li{display:flex;align-items:center;gap:6px;font-size:13px}
+.rr-payment-steps li>span{color:#31583f;background:#e6ecdf;border-radius:50%;width:23px;height:23px;display:grid;place-items:center;font-size:12px;font-weight:700}
+.membership-page .web-section{margin-top:22px;padding:20px;border:1px solid var(--rr-line);background:var(--rr-paper);border-radius:12px}
+.membership-page .web-section h2{scroll-margin:88px}
+.membership-page .web-order .web-badge{background:#eeeadd;color:#5a4930}
+.membership-page .web-order:last-child{border-bottom:0}
+.membership-faq{max-width:760px;margin:34px auto 0}
+.membership-faq>p{margin:6px 0 12px}
+.rr-checkout-hint{margin:10px 0;padding:10px 13px;border:1px solid #d5dacb;background:var(--rr-soft);border-radius:8px;color:var(--rr-ink);overflow-wrap:anywhere}
+.rr-checkout-hint p{margin:4px 0;font-size:14px}
+.rr-vip-active,.rr-vip-history{margin-top:var(--rr-space-xl)}
+.rr-vip-active>h2,.rr-vip-history h2{margin-bottom:var(--rr-space-sm)}
+.rr-vip-order{background:var(--rr-paper);border:1px solid var(--rr-line);border-radius:var(--rr-radius-panel);padding:var(--rr-space-lg);margin-bottom:var(--rr-space-lg)}
+.rr-vip-order>header,.rr-admin-vip-list article>header,.rr-vip-history>header{display:flex;align-items:flex-start;justify-content:space-between;gap:var(--rr-space-sm);flex-wrap:wrap}
+.rr-vip-order>header h3,.rr-admin-vip-list h3,.rr-vip-history li h3{margin:0 0 4px;overflow-wrap:anywhere}
+.rr-vip-order>header h3{font-size:20px}
+.rr-vip-order>header>div:last-child,.rr-vip-history li>div:last-child{display:flex;align-items:center;gap:var(--rr-space-xs);flex-wrap:wrap}
+.rr-vip-order>header strong{font-size:20px;font-variant-numeric:tabular-nums}
+.rr-vip-order>header span:not(.web-badge),.rr-admin-vip-list article>header span:not(.web-badge),.rr-vip-order-id{font-size:13px;color:var(--rr-muted)}
+.rr-vip-order-id{display:flex;align-items:center;gap:4px 10px;flex-wrap:wrap;margin:5px 0;overflow-wrap:anywhere}
+.rr-vip-order-id code{font:inherit;font-variant-numeric:tabular-nums;user-select:all}
+.rr-vip-order-id button{min-height:38px;font-size:13px}
+.rr-order-badge[data-status=paid]{background:var(--rr-soft);color:var(--rr-green)}
+.rr-order-badge[data-status=pending],.rr-order-badge[data-status=needs_action],.rr-order-badge[data-status=submitted]{background:#f0eadb;color:#594526}
+.rr-order-progress{display:flex;flex-wrap:wrap;gap:6px 17px;margin:0 0 14px;padding:12px 0 11px 20px;border-block:1px solid var(--rr-line);color:var(--rr-muted);font-size:13px}
+.rr-order-progress li{padding-right:7px}
+.rr-order-progress [aria-current=step]{font-weight:750;color:var(--rr-active)}
+.rr-payment-in-order h4{margin:0 0 4px}
+.rr-payment-in-order p,.rr-vip-reason{white-space:pre-wrap;overflow-wrap:anywhere}
+.rr-payment-in-order p,.rr-vip-verifying p{margin:4px 0 8px}
+.rr-payment-in-order small{font-size:13px;color:var(--rr-muted)}
+.rr-vip-contact{margin-top:12px}
+.rr-vip-contact summary{min-height:44px;align-content:center;color:var(--rr-active);cursor:pointer}
+.rr-vip-receipt{margin-top:var(--rr-space-md);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:var(--rr-space-md)}
+.rr-vip-receipt>.row{grid-column:1/-1}
+.rr-vip-receipt label{display:block;font-weight:650;font-size:14px;min-width:0}
+.rr-vip-receipt input,.rr-vip-receipt textarea{display:block;width:100%;margin-top:6px;font-weight:400;border-color:var(--rr-line);background:#fff}
+.rr-vip-history ul,.rr-admin-vip-list,.rr-vip-grants{list-style:none;padding:0;margin:0 0 14px}
+.rr-vip-history li,.rr-vip-grants li{display:flex;justify-content:space-between;align-items:flex-start;gap:10px 14px;padding:12px 0;border-bottom:1px solid var(--rr-line)}
+.rr-vip-history p,.rr-admin-vip-list article p{margin:4px 0;overflow-wrap:anywhere}
+.rr-vip-history li p{font-size:13px;color:var(--rr-muted)}
+.rr-vip-history h2,.rr-vip-history h3,.rr-vip-order h3{scroll-margin:82px}
+.rr-vip-checkout{width:min(560px,calc(100% - 24px))}
+.rr-vip-checkout>dl{border-block:1px solid var(--rr-line);padding:5px 0;margin:16px 0}
+.rr-vip-checkout>dl>div{display:grid;grid-template-columns:78px minmax(0,1fr);gap:8px;padding:7px 0}
+.rr-vip-checkout dt{color:var(--rr-muted)}.rr-vip-checkout dd{margin:0;overflow-wrap:anywhere;text-align:right}
+.rr-vip-checkout>div.row,.rr-vip-checkout form>div.row{justify-content:flex-end}
+.rr-admin-vip>header p{margin:5px 0 17px;color:var(--rr-muted)}
+.rr-vip-admin-toolbar{display:flex;align-items:end;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:12px 0;border-block:1px solid var(--rr-line)}
+.rr-vip-admin-toolbar>div{display:flex;flex-wrap:wrap;gap:6px}
+.rr-vip-admin-toolbar .rr-button[aria-pressed=true]{background:var(--rr-soft);border-color:#a9bea9;color:var(--rr-active)}
+.rr-vip-admin-toolbar label{font-size:13px;font-weight:650;gap:4px;min-width:min(100%,255px);max-width:100%}
+.rr-vip-admin-toolbar input{border-color:var(--rr-line)}
+.rr-admin-vip-list article{padding:14px 0;border-bottom:1px solid var(--rr-line);overflow-wrap:anywhere}
+.rr-admin-vip-list article .row,.rr-admin-vip-list article header+button{margin-top:10px}
+.rr-vip-admin-empty{color:var(--rr-muted);padding:12px 0}
+.rr-vip-user-details{margin-top:12px}
+.rr-vip-grants li>div{display:grid;gap:5px}
+.rr-vip-grants li small{color:var(--rr-muted)}
+.rr-vip-grants li .rr-button{flex:none}
+.rr-vip-nav{display:flex;flex-wrap:wrap;gap:8px 18px;margin:12px 0 18px;border-bottom:1px solid var(--rr-line)}
+.rr-vip-nav a{min-height:44px;display:inline-flex;align-items:center;padding:0 6px;border-bottom:2px solid transparent;color:var(--rr-muted);font-weight:650}
+.rr-vip-nav a:hover,.rr-vip-nav a[aria-current]{color:var(--rr-active)}
+.rr-vip-nav a[aria-current]{border-bottom-color:var(--rr-active)}
+.rr-vip-renewal{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:12px 16px;padding:14px 16px;margin:18px 0 24px;border:1px solid #ded5bc;border-radius:var(--rr-radius-panel);background:#f4efe1;color:var(--rr-ink)}
+.rr-vip-renewal>svg{color:#65522d}
+.rr-vip-renewal h2{margin:0;font-size:17px}
+.rr-vip-renewal p{margin:5px 0 0;color:#51462f;font-size:14px}
+#rr-plan-title,#rr-vip-entitlements-title{scroll-margin:82px}
+.rr-vip-entitlements{min-width:0;margin:20px 0 36px}
+.rr-vip-entitlements>header,.rr-entitlement-list article>header{display:flex;justify-content:space-between;align-items:flex-start;gap:8px 16px;flex-wrap:wrap}
+.rr-vip-entitlements>header{padding-bottom:14px;border-bottom:1px solid var(--rr-line)}
+.rr-vip-entitlements>header p,.rr-entitlement-list article>header span:not(.rr-vip-grant-status){font-size:14px;color:var(--rr-muted)}
+.rr-vip-entitlements>header p{margin:4px 0 0}
+.rr-entitlement-list{list-style:none;padding:0;margin:0}
+.rr-entitlement-list li{padding:15px 0;border-bottom:1px solid var(--rr-line)}
+.rr-entitlement-list h3{margin:0 0 4px;overflow-wrap:anywhere}
+.rr-entitlement-list .rr-link{font-size:13px;margin-top:3px}
+.rr-vip-grant-status{display:inline-flex;align-items:center;align-self:start;padding:4px 8px;border-radius:5px;color:var(--rr-muted);background:#eef1e8;font-size:12px;white-space:nowrap}
+.rr-vip-grant-status[data-state=active]{background:var(--rr-soft);color:var(--rr-green)}
+.rr-vip-grant-status:is([data-state=queued],[data-state=scheduled]){background:#f0eadb;color:#594526}
+.rr-vip-grant-line{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.rr-vip-grant-period{display:flex;gap:5px 22px;flex-wrap:wrap;margin:9px 0 4px;font-size:13px}
+.rr-vip-grant-period>div{display:flex;gap:7px;align-items:baseline;flex-wrap:wrap;min-width:0}
+.rr-vip-grant-period dt{color:var(--rr-muted)}
+.rr-vip-grant-period dd{margin:0;font-variant-numeric:tabular-nums}
+.rr-vip-ledger-pages{display:flex;align-items:center;justify-content:center;gap:8px 12px;flex-wrap:wrap;margin-top:18px}
+.rr-vip-checkout .rr-vip-impact{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:11px 0}
+.rr-vip-checkout .rr-vip-impact>div{display:grid;grid-template-columns:1fr;gap:4px;padding:10px;background:var(--rr-soft);border-radius:8px}
+.rr-vip-checkout .rr-vip-impact dd{text-align:left;font-weight:650}
+.rr-order-refund-note{color:#594526;font-size:13px;overflow-wrap:anywhere}
+.rr-order-refund-note strong{color:inherit}
+.rr-order-refund-note small{display:block;color:var(--rr-muted);font-size:12px}
+.rr-refund-order-id{display:block;color:var(--rr-muted);margin-top:4px;overflow-wrap:anywhere}
+.rr-finance-filter{display:flex;align-items:end;flex-wrap:wrap;gap:10px;padding:12px 0;border-block:1px solid var(--rr-line)}
+.rr-finance-filter label{gap:4px;font-size:13px;font-weight:650;min-width:0}
+.rr-finance-filter input{border-color:var(--rr-line);min-width:min(100%,140px)}
+.rr-finance-totals,.rr-vip-checkout .rr-finance-totals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px 14px;padding:12px 0;margin:6px 0 16px;border-block:1px solid var(--rr-line)}
+.rr-finance-totals>div,.rr-vip-checkout .rr-finance-totals>div{display:block;min-width:0;padding:8px 4px;overflow-wrap:anywhere}
+.rr-finance-totals dt,.rr-finance-totals small{font-size:13px;color:var(--rr-muted)}
+.rr-finance-totals dd,.rr-vip-checkout .rr-finance-totals dd{text-align:left;font-size:clamp(17px,2.2vw,27px);font-weight:750;margin:4px 0;font-variant-numeric:tabular-nums}
+.rr-finance-results{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.rr-finance-results h3{margin:0;scroll-margin:82px}
+.rr-finance-results span{font-size:13px;color:var(--rr-muted)}
+.rr-finance-events,.rr-refund-items ul{list-style:none;padding:0;margin:0}
+.rr-finance-events li{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:start;gap:9px 14px;padding:12px 0;border-bottom:1px solid var(--rr-line);overflow-wrap:anywhere}
+.rr-finance-events li:first-child{margin-top:7px;border-top:1px solid var(--rr-line)}
+.rr-finance-event-type{font-size:12px;padding:4px 8px;border-radius:5px;background:var(--rr-soft);color:var(--rr-green);white-space:nowrap}
+.rr-finance-event-type[data-kind=refund]{background:#f0eadb;color:#594526}
+.rr-finance-events small,.rr-refund-items small{display:block;margin-top:3px;color:var(--rr-muted)}
+.rr-finance-events .rr-link{font-size:13px}
+.rr-finance-amount{font-variant-numeric:tabular-nums}
+.rr-refund-dialog{overflow:auto}
+.rr-refund-form{gap:12px}
+.rr-refund-amount{display:flex;align-items:end;flex-wrap:wrap;gap:4px 12px}
+.rr-refund-amount label{flex:1;min-width:min(100%,150px)}
+.rr-refund-fill{font-size:13px;white-space:nowrap;min-height:44px}
+.rr-refund-items h3{margin:15px 0 6px}
+.rr-refund-items li{padding:9px 0;border-bottom:1px solid var(--rr-line);overflow-wrap:anywhere}
+.rr-refund-items li p{margin:4px 0;font-size:13px}
+@media(max-width:620px){
+ .membership-page{padding-top:15px}.rr-membership-intro{align-items:flex-start;flex-direction:column;gap:14px;padding:22px 16px}
+ .rr-membership-intro h1{font-size:36px}.rr-membership-intro p{font-size:14px}.rr-membership-status{padding:9px 12px}
+ .rr-membership-benefits{padding:13px;gap:7px}.rr-membership-benefits svg{width:18px}.rr-membership-benefits h2,.rr-plan-section h2{font-size:18px}
+ .rr-membership-benefits p{font-size:13px}.library-portal .rr-plans{gap:8px}.library-portal .rr-plan{padding:12px}.rr-plan h3,.web-plan.rr-plan h3{font-size:16px}
+ .rr-price.is-unavailable{font-size:18px}.rr-payment-steps{gap:7px 12px}.membership-page .web-section{padding:15px}.membership-faq{margin-top:25px}
+ .rr-vip-order{padding:var(--rr-space-sm)}.rr-vip-receipt{grid-template-columns:minmax(0,1fr);gap:var(--rr-space-sm)}
+ .rr-vip-history li,.rr-vip-grants li{flex-wrap:wrap}.rr-vip-admin-toolbar label{flex:1}
+ .rr-vip-renewal{grid-template-columns:auto minmax(0,1fr);padding:12px}.rr-vip-renewal .rr-button{grid-column:2;justify-self:start}
+ .rr-vip-grant-period{gap:4px 12px}.rr-vip-checkout .rr-vip-impact{grid-template-columns:minmax(0,1fr)}
+ .rr-finance-totals,.rr-vip-checkout .rr-finance-totals{gap:5px}
+ .rr-finance-events li{gap:7px}.rr-finance-filter label{flex:1}
+}

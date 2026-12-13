@@ -1,0 +1,18 @@
+.cover .cover-picture {
+ position:absolute;
+ inset:0;
+ display:block;
+ margin:0;
+ padding:0;
+ border:0;
+ pointer-events:none;
+}
+.cover .cover-picture img {
+ display:block;
+ width:100%;
+ height:100%;
+ object-fit:contain;
+ background:#e9edf3;
+ visibility:hidden;
+}
+.cover .cover-picture img[data-loaded=true] {visibility:visible}

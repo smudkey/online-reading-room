@@ -1,0 +1,31 @@
+.rr-avatar{overflow:hidden;flex-shrink:0}
+.rr-avatar img{width:100%;height:100%;object-fit:cover}
+.rr-avatar.rr-avatar-large{width:68px;height:68px}
+.rr-member-mark{display:inline-grid;place-items:center;width:25px;height:25px;flex-shrink:0;border-radius:50%;background:#f6e8be;color:#67480b}
+.rr-user-menu>div>.rr-sign-out{display:flex;align-items:center;gap:8px;width:100%;padding:8px 11px;min-height:44px;background:transparent;border:0;border-top:1px solid var(--rr-line);color:#773a29;font-size:14px;border-radius:5px;text-align:left}
+.rr-user-menu>div>.rr-sign-out:hover{background:#f5eee7}
+.rr-profile-identity{display:flex;align-items:center;gap:var(--rr-space-md);margin-top:var(--rr-space-md);min-width:0}
+.rr-profile-identity>div{min-width:0}
+.rr-profile-identity h3{display:flex;align-items:center;gap:8px;overflow-wrap:anywhere;margin:0 0 5px}
+.rr-profile-identity p{margin:0;color:var(--rr-muted);overflow-wrap:anywhere}
+.rr-profile-actions{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.rr-profile-orders{list-style:none;padding:0;margin:13px 0}
+.rr-profile-orders li{display:grid;grid-template-columns:minmax(0,1fr) max-content;gap:6px 12px;border-bottom:1px solid var(--rr-line);padding:11px 0;align-items:start}
+.rr-profile-orders li>div{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.rr-profile-orders li>small{grid-column:1/-1;color:var(--rr-muted);overflow-wrap:anywhere}
+.rr-profile-orders li>strong{font-variant-numeric:tabular-nums}
+.web-account section[id]{scroll-margin-top:85px}
+.rr-wrap.web-account{max-width:none}
+.rr-account-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.65fr);grid-template-areas:"profile orders" "security orders";align-items:start;gap:var(--rr-space-lg);padding-bottom:var(--rr-space-xl)}
+.rr-account-layout>section{min-width:0;border-top:1px solid var(--rr-line);padding:var(--rr-space-lg) 0}
+.rr-account-layout>section>h2{font-size:21px;margin:0 0 var(--rr-space-sm)}
+.rr-account-profile{grid-area:profile}
+.rr-account-orders{grid-area:orders}
+.rr-account-security{grid-area:security}
+.rr-account-security .web-settings-form{max-width:380px;gap:var(--rr-space-md)}
+.rr-account-orders h2{scroll-margin-top:85px}
+@media(max-width:720px){
+ .rr-account-layout{grid-template-columns:minmax(0,1fr);grid-template-areas:"profile" "orders" "security";gap:var(--rr-space-sm)}
+ .rr-wrap.web-account .rr-page-heading{flex-direction:row;align-items:flex-start}
+}
+@media(max-width:480px){.rr-member-mark{width:20px;height:20px}.rr-member-mark svg{width:13px}.rr-avatar.rr-avatar-large{width:58px;height:58px}}

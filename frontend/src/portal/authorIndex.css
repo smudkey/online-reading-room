@@ -1,0 +1,26 @@
+.rr-author-directory{padding-bottom:var(--rr-space-xl)}
+.rr-author-toolbar{display:grid;grid-template-columns:minmax(0,450px) minmax(140px,180px);gap:var(--rr-space-md);align-items:end;justify-content:space-between;padding:var(--rr-space-md) 0;border-block:1px solid var(--rr-line)}
+.rr-author-search,.rr-author-sort{display:grid;gap:6px;min-width:0;font-size:13px;font-weight:650}
+.rr-author-search>div{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:var(--rr-space-xs);min-width:0;padding:0 6px 0 12px;border:1px solid var(--rr-line);border-radius:var(--rr-radius-control);color:var(--rr-muted);background:var(--rr-paper)}
+.rr-author-search>div:focus-within{outline:2px solid var(--rr-active);outline-offset:2px}
+.rr-author-search input{min-width:0;width:100%;padding-inline:0;border:0;background:transparent;color:var(--rr-ink);font-weight:400}
+.rr-author-search input:focus-visible{outline:none}
+.rr-author-search input::-webkit-search-cancel-button{display:none}
+.rr-author-sort select{width:100%;border-color:var(--rr-line);background:var(--rr-paper);font-weight:400}
+.rr-author-result-count{margin:var(--rr-space-lg) 0 var(--rr-space-xs);font-family:var(--rr-font-ui);font-size:16px;font-variant-numeric:tabular-nums}
+.rr-author-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:var(--rr-space-lg);margin:0;padding:0;list-style:none}
+.rr-author-list li{min-width:0;border-bottom:1px solid var(--rr-line)}
+.rr-author-list a{display:grid;grid-template-columns:37px minmax(0,1fr) 17px;gap:var(--rr-space-sm);align-items:center;min-height:84px;padding:10px 6px 10px 0;color:var(--rr-active)}
+.rr-author-list a:hover strong{text-decoration:underline;text-underline-offset:4px}
+.rr-author-cover .cover{width:37px;aspect-ratio:3/4;padding:6px 4px 4px}
+.rr-author-cover .cover strong{font-size:7px}.rr-author-cover .cover span{display:none}
+.rr-author-row-copy{display:grid;gap:4px;min-width:0;color:var(--rr-ink);overflow-wrap:anywhere}
+.rr-author-row-copy strong{font-size:16px}
+.rr-author-row-copy>span{font-size:13px;color:var(--rr-muted);font-variant-numeric:tabular-nums}
+.rr-author-more{margin-top:var(--rr-space-lg)}
+@media(max-width:850px){.rr-author-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){
+ .rr-author-toolbar,.rr-author-list{grid-template-columns:minmax(0,1fr)}
+ .rr-author-sort{grid-template-columns:1fr minmax(138px,auto);align-items:center}
+ .rr-author-list a{min-height:70px}
+}
